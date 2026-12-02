@@ -1,0 +1,29 @@
+services:
+  # Your web application (or replace this with your existing app service)
+  web-app:
+    image: nginx:alpine
+    container_name: web_app_container
+    restart: unless-stopped
+    expose:
+      - "80"
+    networks:
+      - tunnel-network
+
+  # The Cloudflare Tunnel Connector
+  cloudflared:
+    image: cloudflare/cloudflared:latest
+    container_name: cloudflared_tunnel
+    restart: unless-stopped
+    environment:
+      - TUNNEL_TOKEN=${TUNNEL_TOKEN}
+    env_file:
+      - .env
+    command: tunnel --no-autoupdate run
+    depends_on:
+      - web-app
+    networks:
+      - tunnel-network
+
+networks:
+  tunnel-network:
+    driver: bridge
