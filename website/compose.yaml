@@ -1,0 +1,9 @@
+services:
+   portfolio:
+    image: nginx:alpine
+    container_name: portfolio
+    restart: unless-stopped
+    ports:
+       - 8088:80
+    volumes:
+       - ./content:/usr/share/nginx/html:ro
