@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Manish Twayana — Web Developer</title>
+<meta name="description" content="Portfolio of Manish Twayana, web developer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600&family=Noto+Serif+Devanagari:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/js/all.min.js" defer crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</head>
+<body>
+<div class="bg-art" aria-hidden="true">
+  <span class="b b1"></span><span class="b b2"></span><span class="b b3"></span><span class="b b4"></span>
+  <span class="ring r1"></span><span class="ring r2"></span>
+  <span class="sq sq1"></span><span class="sq sq2"></span>
+  <span class="dots"></span>
+  <svg class="wave" viewBox="0 0 1440 320" preserveAspectRatio="none">
+    <path class="w1" d="M0 190 Q 360 60 720 190 T 1440 190 T 2160 190 T 2880 190"/>
+    <path class="w2" d="M0 245 Q 360 140 720 245 T 1440 245 T 2160 245 T 2880 245"/>
+    <path class="w3" d="M0 290 Q 360 215 720 290 T 1440 290 T 2160 290 T 2880 290"/>
+  </svg>
+</div>
+
+<div class="progress" id="bar"></div>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Manish Twayana, home" data-i18n-aria="logo_aria">
+      <span class="logo-main">Manish<span class="logo-dot">.</span></span>
+      <span class="logo-sub">TWAYANA</span>
+    </a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    <nav id="nav">
+      <a href="#about" data-i18n="nav_about">About</a>
+      <a href="#work" data-i18n="nav_work">Work</a>
+      <a href="#design" data-i18n="nav_design">Design</a>
+      <a href="#experience" data-i18n="nav_exp">Experience</a>
+      <a href="#contact" data-i18n="nav_contact">Contact</a>
+      <button class="toggle" id="theme" type="button" aria-label="Toggle colour theme" data-i18n="theme" data-i18n-aria="theme_aria">Theme</button>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap">
+    <div class="hero">
+      <div class="hero-text">
+      <div class="eyebrow" data-i18n="role">Web Developer</div>
+      <h1 data-i18n-html="h1">I build <span class="mark">fast, clear</span> and well-crafted websites<span style="color:var(--orange)">.</span></h1>
+      <p class="lead" data-i18n="lead">Hi, I’m Manish Twayana, a web developer who cares about clean code, thoughtful design and interfaces people enjoy using.</p>
+      <div class="cta">
+        <a class="btn primary" href="#work"><span data-i18n="cta_work">View my work</span><i class="fa-solid fa-arrow-down"></i></a>
+        <a class="btn ghost" href="#contact"><i class="fa-solid fa-paper-plane"></i><span data-i18n="cta_contact">Get in touch</span></a>
+      </div>
+      <div class="status"><span class="dot"></span> <span data-i18n="status">Open to web developer roles</span></div>
+      </div>
+      <div class="hero-photo"><div class="photo-float"><img src="images/manish.webp" width="671" height="1241" decoding="async" alt="Manish Twayana in a black suit, making a peace sign" data-i18n-alt="photo_alt"></div></div>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap about">
+      <div>
+        <h2 data-i18n="about_h">About me</h2>
+        <p data-i18n="about_p1">I’m a web developer focused on building responsive, accessible and maintainable websites and web apps. I enjoy turning an idea into something that works well on every screen and feels good to use.</p>
+        <p data-i18n="about_p2">I’m currently looking for a web developer role where I can contribute to a team, keep learning and ship work that matters.</p>
+      </div>
+      <div>
+        <h2 data-i18n="skills_h">Skills</h2>
+        <div class="skills">
+          <!-- Replace with your own stack -->
+          <span class="tag"><i class="fa-brands fa-docker"></i>Containerization</span><span class="tag"><i class="fa-brands fa-php"></i>Php</span><span class="tag"><i class="fa-solid fa-database"></i>Databases & Data Integrity</span><span class="tag"><i class="fa-brands fa-html5"></i>HTML</span><span class="tag"><i class="fa-brands fa-css3-alt"></i>CSS</span><span class="tag"><i class="fa-brands fa-js"></i>JavaScript</span>
+          <span class="tag"><i class="fa-brands fa-react"></i>React</span><span class="tag"><i class="fa-brands fa-node-js"></i>Node.js</span><span class="tag"><i class="fa-brands fa-git-alt"></i>Git</span>
+          <span class="tag"><i class="fa-solid fa-mobile-screen-button"></i><span data-i18n="skill_resp">Responsive design</span></span><span class="tag"><i class="fa-solid fa-universal-access"></i><span data-i18n="skill_a11y">Accessibility</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <h2 data-i18n="work_h">Selected projects</h2>
+      <div class="grid">
+        <!-- Replace each card with a real project -->
+        <article class="card">
+          <div class="thumb" data-i18n="shot">Project screenshot</div>
+          <div class="body">
+            <h3 data-i18n="proj1">Project One</h3>
+            <p data-i18n="proj_desc">A short description: what it does, who it’s for and the problem it solves.</p>
+            <div class="skills"><span class="tag">React</span><span class="tag">CSS</span></div>
+            <div class="links"><a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i><span data-i18n="live">Live site</span></a><a href="#"><i class="fa-solid fa-code"></i><span data-i18n="code">Code</span></a></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb" data-i18n="shot">Project screenshot</div>
+          <div class="body">
+            <h3 data-i18n="proj2">Project Two</h3>
+            <p data-i18n="proj_desc">A short description: what it does, who it’s for and the problem it solves.</p>
+            <div class="skills"><span class="tag">JavaScript</span><span class="tag">API</span></div>
+            <div class="links"><a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i><span data-i18n="live">Live site</span></a><a href="#"><i class="fa-solid fa-code"></i><span data-i18n="code">Code</span></a></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb" data-i18n="shot">Project screenshot</div>
+          <div class="body">
+            <h3 data-i18n="proj3">Project Three</h3>
+            <p data-i18n="proj_desc">A short description: what it does, who it’s for and the problem it solves.</p>
+            <div class="skills"><span class="tag">Node.js</span><span class="tag">Database</span></div>
+            <div class="links"><a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i><span data-i18n="live">Live site</span></a><a href="#"><i class="fa-solid fa-code"></i><span data-i18n="code">Code</span></a></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="design">
+    <div class="wrap">
+      <h2 data-i18n="design_h">Designs</h2>
+      <div class="grid">
+        <!-- Swap these placeholders for your design images -->
+        <div class="card"><div class="thumb" style="border:0;aspect-ratio:4/3" data-i18n="design1">Design 1</div></div>
+        <div class="card"><div class="thumb" style="border:0;aspect-ratio:4/3" data-i18n="design2">Design 2</div></div>
+        <div class="card"><div class="thumb" style="border:0;aspect-ratio:4/3" data-i18n="design3">Design 3</div></div>
+      </div>
+      <p class="note" data-i18n="design_note">Add your own design work here: mockups, logos, UI concepts.</p>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <h2 data-i18n="exp_h">Experience</h2>
+      <div class="timeline">
+        <div class="job">
+          <h3 data-i18n="job1_t">Web Developer</h3>
+          <div class="meta" data-i18n="job1_m">Company name · Year – Present</div>
+          <p data-i18n="job1_p">Describe what you built and the result, ideally with a number or outcome.</p>
+        </div>
+        <div class="job">
+          <h3 data-i18n="job2_t">Previous role or education</h3>
+          <div class="meta" data-i18n="job2_m">Organisation · Year – Year</div>
+          <p data-i18n="job2_p">Add a line about your responsibilities or what you learned.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2 data-i18n="contact_h">Let’s work together</h2>
+      <p data-i18n="contact_p">I’m open to web developer opportunities. If you have a role or a project in mind, I’d love to hear from you.</p>
+      <a class="btn primary" href="mailto:your.email@example.com"><i class="fa-solid fa-envelope"></i><span data-i18n="email">Email me</span></a>
+      <p class="note social">
+        <a href="#"><i class="fa-brands fa-github"></i><span>GitHub</span></a>
+        <a href="#"><i class="fa-brands fa-linkedin"></i><span>LinkedIn</span></a>
+        <a href="#"><i class="fa-solid fa-file-lines"></i><span data-i18n="resume">Résumé (PDF)</span></a>
+      </p>
+    </div>
+  </section>
+</main>
+
+<div class="langpick" role="group" aria-label="Language" data-i18n-aria="lang_aria"><i class="lang-ind" aria-hidden="true"></i><button type="button" data-l="en" lang="en" aria-pressed="true">English</button><button type="button" data-l="ne" lang="ne" aria-pressed="false">नेपाली</button></div>
+<footer>© <span id="yr">2026</span> Manish Twayana</footer>
+
+<script src="translations.js" defer></script>
+<script src="script.js" defer></script>
+</body>
+</html>
