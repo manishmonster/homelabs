@@ -1,18 +1,37 @@
 # Ignore a specific file
 .env
-
+.db*
+settings.*
+*.pid
+config.*
+*.conf
+anime-list.xml
 # Ignore an entire folder
 node_modules/
 homeassistance/config/
 .vscode/
-*/cache/
-*/config/
-*/data/
-*/db/
-*/ssl-keys/
-*/vw-data/
-*/letsencrypt/
-trilium_data/
+**/cache/
+**/config/
+**/data/
+**/db/
+**/ssl-keys/
+**/vw-data/
+**/letsencrypt/
+trilium-data/
+**/backup/
+**/logs/
+**/metadata/
+**/homepage/glance/glance_logs
+**/asp/
+**/Backups/
+**/MediaCover/
+**/Definitions/
+**/servers/
+**/Sentry/
+**/qBittorrent/
 # Ignore all files with a specific extension
 *.log
-homepage/glance/glance_logs.txt
+*.log.*
+*.sqlite
+*.db*
+*.txt
