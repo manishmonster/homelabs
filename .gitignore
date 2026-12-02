@@ -12,6 +12,7 @@ homeassistance/config/
 */ssl-keys/
 */vw-data/
 */letsencrypt/
+trilium_data/
 # Ignore all files with a specific extension
 *.log
 homepage/glance/glance_logs.txt
