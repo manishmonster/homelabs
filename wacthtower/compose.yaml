@@ -1,0 +1,11 @@
+services:
+  watchtower:
+    image: nickfedor/watchtower
+    container_name: watchtower
+    command:
+      - --cleanup=true
+    restart: always
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+    environment:
+      - WATCHTOWER_POLL_INTERVAL=7200 # Check for updates every 7200 seconds (2 hours i.e 2*60*60)
