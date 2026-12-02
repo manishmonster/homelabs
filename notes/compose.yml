@@ -1,0 +1,19 @@
+services:
+  trilium:
+    # Pinning a specific version tag (e.g., v0.95.0) is recommended over :latest
+    # so desktop clients don't hit version-mismatch errors during sync.
+    image: triliumnext/trilium:latest
+    container_name: trilium
+    restart: unless-stopped
+    ports:
+      # Change the left port if 8080 is already in use on your host
+      - "8384:8080"
+    volumes:
+      # Stores your SQLite database, attachments, and config on the host
+      - ./trilium-data:/home/node/trilium-data
+      # Syncs container timezone with the host (remove and set TZ env var if unavailable)
+      - /etc/localtime:/etc/localtime:ro
+    environment:
+      - TZ=Asia/Kathmandu
+      - PUID=1000
+      - PGID=1000
