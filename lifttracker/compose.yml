@@ -1,0 +1,14 @@
+services:
+  lifttrace:
+    image: ghcr.io/traceapps/lifttrace:latest
+    container_name: lifttrace
+    ports:
+      - 3002:3002
+    volumes:
+      - ./data/db:/data/db
+      - ./data/uploads:/data/uploads
+    environment:
+      - DB_PATH=/data/db/lifttrace.db
+      - UPLOADS_PATH=/data/uploads
+      - JWT_SECRET=IbMn27Zut4hyXUA0UkZju64Fvhbo01
+    restart: unless-stopped
