@@ -1,0 +1,9 @@
+services:
+   portfolio:
+    image: nginx:alpine
+    container_name: portfolio-test
+    restart: unless-stopped
+    ports:
+       - 8087:80
+    volumes:
+       - ./portfolio-site:/usr/share/nginx/html:ro
