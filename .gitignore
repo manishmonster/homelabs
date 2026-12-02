@@ -1,0 +1,17 @@
+# Ignore a specific file
+.env
+
+# Ignore an entire folder
+node_modules/
+homeassistance/config/
+.vscode/
+*/cache/
+*/config/
+*/data/
+*/db/
+*/ssl-keys/
+*/vw-data/
+*/letsencrypt/
+# Ignore all files with a specific extension
+*.log
+homepage/glance/glance_logs.txt
