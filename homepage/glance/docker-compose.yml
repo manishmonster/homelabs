@@ -1,0 +1,46 @@
+
+services:
+  glance:
+    container_name: glance
+    image: glanceapp/glance
+    restart: unless-stopped
+    volumes:
+      - ./config:/app/config
+      - ./assets:/app/assets
+      - /var/run/docker.sock:/var/run/docker.sock
+      - /etc/localtime:/etc/localtime:ro
+      # Optionally, also mount docker socket if you want to use the docker containers widget
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+      - /data:/data:ro
+    ports:
+      - 7575:8080
+    env_file: .env
+    networks:
+      - glance-docker-api
+  # docker-swarm-proxy service to be added
+  glance-docker-swarm-proxy:
+    image: tecnativa/docker-socket-proxy
+    environment:
+      - LOG_LEVEL=info
+      - SERVICES=1 # Required
+      - NODES=1 # Required
+      - TASKS=1 # Required
+      - NETWORKS=1
+      - CONTAINERS=1
+      - INFO=1
+      - POST=0 # Disable write operations
+      - BUILD=0
+      - COMMIT=0
+      - EXEC=0
+      - IMAGES=0
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+    restart: unless-stopped
+    networks:
+      - glance-docker-api # Must have the same network attached
+    
+
+# === Networks ===
+networks:
+  glance-docker-api:
+    driver: bridge

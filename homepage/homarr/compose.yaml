@@ -1,0 +1,17 @@
+services:
+  homarr:
+    container_name: homarr
+    image: ghcr.io/homarr-labs/homarr:latest
+    restart: unless-stopped
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock 
+      - ./configs:/app/data/configs
+      - ./icons:/app/public/icons
+      - ./data:/data
+      - ./imgs/backgrounds:/app/public/imgs/backgrounds
+    ports:
+      - '7575:7575'
+    environment:
+      - TZ= Pacific/Auckland
+      - SECRET_ENCRYPTION_KEY=f38d1b26cc582885d7b84ac2ca437f5822f37f99a5f399d68ae03d604e90cbf8
+      
