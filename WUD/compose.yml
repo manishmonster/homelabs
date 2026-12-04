@@ -1,0 +1,23 @@
+services:
+  wud:
+    image: getwud/wud:latest
+    container_name: wud
+    restart: unless-stopped
+    ports:
+      - "30:3000"
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - ./wud-store:/store
+    environment:
+      - WUD_WATCHER_LOCAL_SOCKET=/var/run/docker.sock
+      # Optional: check every 6 hours (cron syntax)
+      - WUD_WATCHER_LOCAL_CRON=0 */6 * * *
+      # Optional: basic authentication for the Web UI
+      - WUD_AUTH_BASIC_ADMIN_USER=admin
+      - WUD_AUTH_BASIC_ADMIN_HASH=Test123
+      # Enable the local Docker auto-updater trigger
+      - WUD_TRIGGER_DOCKER_LOCAL_PRUNE=true
+      # Set to false so containers only auto-update if they explicitly have the label below
+      - WUD_TRIGGER_DOCKER_LOCAL_AUTO=true
+      # Discord Webhook Notification
+      - WUD_TRIGGER_DISCORD_SERVER_URL=https://discord.com/api/webhooks/1577966945926381629/GMhYkdxlvqKbVz6Op1sbRnTrR6fJCijSOdb7TumqT_N8AR3oN5sP-6ybsq8P1DLuHanZ
