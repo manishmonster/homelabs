@@ -5,6 +5,8 @@ settings.*
 *.pid
 config.*
 *.conf
+.sqlite
+.sqlite-*
 anime-list.xml
 # Ignore an entire folder
 node_modules/
