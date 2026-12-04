@@ -37,3 +37,5 @@ trilium-data/
 *.sqlite
 *.db*
 *.txt
+WUD/wud-store/wud.sqlite-shm
+WUD/wud-store/wud.sqlite-wal
